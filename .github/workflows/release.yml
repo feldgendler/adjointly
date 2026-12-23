@@ -54,7 +54,7 @@ jobs:
       # the GitHub API; and it needs @changesets/cli 3, which package.json has. `npm run release`
       # runs `changeset publish` with the environment the action sets (CHANGESETS_OUTPUT), which
       # is how it learns what was published.
-      - uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+      - uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           version-script: npm run version-packages
           publish-script: npm run release
